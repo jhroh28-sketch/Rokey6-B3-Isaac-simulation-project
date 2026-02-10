@@ -1,0 +1,21 @@
+[02/10/26, 15:04:59:848] info: 
+╔════════════════════════════════════════════════════════╗
+║      Slack 4.46.99, linux 6.8.0-40-generic on x64      ║
+╚════════════════════════════════════════════════════════╝ 
+[02/10/26, 15:04:59:849] info: Configured logger via 
+{
+  "enableConsoleTransport": true,
+  "identifierOverride": "webapp-service-worker-console",
+  "loggerInstanceCount": 2
+}
+[02/10/26, 15:04:59:849] info: Predefined values for process 
+{
+  "NODE_ENV": "production",
+  "platform": "linux",
+  "type": "browser",
+  "timeZone": "Asia/Seoul",
+  "PACKAGE_MANIFEST.productName": "Slack",
+  "PACKAGE_MANIFEST.version": "4.46.99",
+  "PACKAGE_MANIFEST.commit": "bec7076",
+  "PACKAGE_MANIFEST.branch": "HEAD"
+}

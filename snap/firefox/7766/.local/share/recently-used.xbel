@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xbel version="1.0"
+      xmlns:bookmark="http://www.freedesktop.org/standards/desktop-bookmarks"
+      xmlns:mime="http://www.freedesktop.org/standards/shared-mime-info"
+>
+  <bookmark href="file:///home/rokey/Downloads/1-Digital-Twin-2a71a927bf95801a87b4cc2996f74dbb" added="2026-02-10T03:01:22.848251Z" modified="2026-02-10T03:01:22.848255Z" visited="2026-02-10T03:01:22.848252Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox_firefox %u&apos;" modified="2026-02-10T03:01:22.848253Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/rokey/Downloads/1-Digital-Twin-2a71a927bf95801a87b4cc2996f74dbb(1)" added="2026-02-10T03:04:26.102673Z" modified="2026-02-10T03:04:26.102678Z" visited="2026-02-10T03:04:26.102673Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox_firefox %u&apos;" modified="2026-02-10T03:04:26.102675Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/rokey/Downloads/isaac-sim-standalone-5.0.0-linux-x86_64.zip" added="2026-02-10T05:49:11.782893Z" modified="2026-02-10T05:49:11.782897Z" visited="2026-02-10T05:49:11.782894Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/zip"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox_firefox %u&apos;" modified="2026-02-10T05:49:11.782895Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/rokey/Downloads/code_1.109.0-1770171879_amd64.deb" added="2026-02-10T05:52:15.561064Z" modified="2026-02-10T05:52:15.561069Z" visited="2026-02-10T05:52:15.561065Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/vnd.debian.binary-package"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox_firefox %u&apos;" modified="2026-02-10T05:52:15.561067Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+</xbel>

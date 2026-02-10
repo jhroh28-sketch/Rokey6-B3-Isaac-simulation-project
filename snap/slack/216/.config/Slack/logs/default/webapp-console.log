@@ -1,0 +1,143 @@
+[02/10/26, 15:04:59:935] info: 
+╔════════════════════════════════════════════════════════╗
+║      Slack 4.46.99, linux 6.8.0-40-generic on x64      ║
+╚════════════════════════════════════════════════════════╝ 
+[02/10/26, 15:04:59:936] info: Configured logger via 
+{
+  "enableConsoleTransport": true,
+  "identifierOverride": "webapp-console",
+  "loggerInstanceCount": 3
+}
+[02/10/26, 15:04:59:936] info: Predefined values for process 
+{
+  "NODE_ENV": "production",
+  "platform": "linux",
+  "type": "browser",
+  "timeZone": "Asia/Seoul",
+  "PACKAGE_MANIFEST.productName": "Slack",
+  "PACKAGE_MANIFEST.version": "4.46.99",
+  "PACKAGE_MANIFEST.commit": "bec7076",
+  "PACKAGE_MANIFEST.branch": "HEAD"
+}
+[02/10/26, 15:05:00:440] info: Starting Sentry (Preload) 
+[02/10/26, 15:05:00:440] info: getSentryDSN: Setting sentry URL to slack.com 
+[02/10/26, 15:05:00:444] info: [DESKTOP PRELOAD]	Creating desktop interface object 
+[02/10/26, 15:05:00:444] info: [DESKTOP PRELOAD]	Exposing context bridge 
+[02/10/26, 15:05:00:448] info: Store: WINDOW_CREATED {
+  "type": "main",
+  "webappType": "app",
+  "id": 2,
+  "frame": {
+    "isHtmlFullScreen": false,
+    "isCurrentlyAudible": false,
+    "isFullScreen": false,
+    "isMinimized": false,
+    "isMaximized": false,
+    "isVisible": false,
+    "isFocused": false,
+    "bounds": {
+      "x": 915,
+      "y": 513,
+      "width": 800,
+      "height": 600
+    },
+    "hasVibrancy": false,
+    "isAlwaysOnTop": false
+  }
+} 
+[02/10/26, 15:05:00:449] info: Store: RECORD_PERFORMANCE_TIMING {
+  "phase": 1,
+  "interval": 94
+} 
+[02/10/26, 15:05:00:449] info: Store: UPDATE_SETTINGS {
+  "keyboardLayout": "kr,us"
+} 
+[02/10/26, 15:05:00:451] info: Store: UPDATE_SETTINGS {
+  "launchOnStartup": false,
+  "PrefSSBFileDownloadPath": "/home/[REDACTED]/Downloads",
+  "PrefSSBFileDownloadPathDisplayName": "Downloads",
+  "hasRunApp": true
+} 
+[02/10/26, 15:05:00:451] info: Store: UPSERT_WEB_CONTENTS {
+  "id": 2,
+  "state": "unloaded",
+  "type": "app"
+} 
+[02/10/26, 15:05:00:451] info: Store: SET_HW_ACCEL_AVAILABILITY enabled 
+[02/10/26, 15:05:00:451] info: Store: UPDATE_DESKTOP_FEATURES [
+  "desktop_loading_screen"
+] 
+[02/10/26, 15:05:00:452] info: Store: UPDATE_SETTINGS {
+  "signInMethod": "browser"
+} 
+[02/10/26, 15:05:00:452] info: Store: UPDATE_SETTINGS {
+  "devToolsEnabled": false
+} 
+[02/10/26, 15:05:00:639] info: Store: MAGIC_LOGIN_IN_PROGRESS false 
+[02/10/26, 15:05:01:838] info: Store: UPDATE_SETTINGS {
+  "userTheme": "light"
+} 
+[02/10/26, 15:05:01:838] info: 10 CDN assets loaded OK 
+[02/10/26, 15:05:01:847] info: [TRACER] Tracing is not sampled by default for this session. 
+[02/10/26, 15:05:01:850] warn: TELEMETRY You tried to get a team-specific telemeter but didn’t provide enough context and are getting the generic telemeter instead which is likely not what you want. 
+[02/10/26, 15:05:01:852] warn: TELEMETRY You tried to get a team-specific telemeter but didn’t provide enough context and are getting the generic telemeter instead which is likely not what you want. 
+[02/10/26, 15:05:01:894] info: Store: UPDATE_SETTINGS {
+  "systemThemeSyncEnabled": false
+} 
+[02/10/26, 15:05:01:894] info: Store: UPSERT_WEB_CONTENTS {
+  "id": 2,
+  "state": "loaded"
+} 
+[02/10/26, 15:05:01:895] info: Store: RECORD_PERFORMANCE_TIMING {
+  "phase": 2,
+  "interval": 2013
+} 
+[02/10/26, 15:05:01:903] info: Store: MAIN_WINDOW_SHOWN  
+[02/10/26, 15:05:01:904] info: Store: CLEAR_NOTIFICATIONS  
+[02/10/26, 15:05:02:337] info: Breadcrumb: fetch: undefined {
+  "method": "GET",
+  "url": "[REDACTED]",
+  "status_code": 200
+} 
+[02/10/26, 15:05:02:339] info: [DESKTOP PRELOAD]	Network status check {
+  "elapsed_time_ms": 443,
+  "navigator_online": true,
+  "api_test": "online"
+} 
+[02/10/26, 15:05:02:341] info: Store: SET_NETWORK_STATUS online 
+[02/10/26, 15:05:02:522] info: Store: UPSERT_WEB_CONTENTS {
+  "id": 2,
+  "type": "app",
+  "history": "[REDACTED]"
+} 
+[02/10/26, 15:05:02:929] info: Store: UPDATE_SETTINGS {
+  "mainWindowSettings": {
+    "fullScreen": false,
+    "maximized": false,
+    "bounds": {
+      "x": 715,
+      "y": 342,
+      "width": 1200,
+      "height": 944
+    }
+  }
+} 
+[02/10/26, 15:05:07:072] info: Store: UPDATE_SETTINGS {
+  "mainWindowSettings": {
+    "fullScreen": false,
+    "maximized": false,
+    "bounds": {
+      "x": 231,
+      "y": 700,
+      "width": 1200,
+      "height": 944
+    }
+  }
+} 
+[02/10/26, 15:05:09:873] info: Breadcrumb: ui.click: body > div#page_contents > div.p-autoclog__hook > div.p-ssb_landing.is-loaded  
+[02/10/26, 15:05:10:806] info: Store: QUIT_APP  
+[02/10/26, 15:05:10:807] info: Store: DOWNLOADS_CLEANED_UP  
+[02/10/26, 15:05:10:813] info: Store: UPSERT_WEB_CONTENTS {
+  "id": 2,
+  "state": "page-closed"
+} 

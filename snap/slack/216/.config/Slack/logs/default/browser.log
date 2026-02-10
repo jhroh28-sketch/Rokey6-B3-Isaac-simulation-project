@@ -1,0 +1,750 @@
+[02/10/26, 15:04:59:282] info: 
+╔════════════════════════════════════════════════════════╗
+║      Slack 4.46.99, linux 6.8.0-40-generic on x64      ║
+╚════════════════════════════════════════════════════════╝ 
+[02/10/26, 15:04:59:283] info: Configured logger via 
+{
+  "loggerInstanceCount": 1
+}
+[02/10/26, 15:04:59:296] info: Predefined values for process 
+{
+  "NODE_ENV": "production",
+  "platform": "linux",
+  "type": "browser",
+  "timeZone": "Asia/Seoul",
+  "PACKAGE_MANIFEST.productName": "Slack",
+  "PACKAGE_MANIFEST.version": "4.46.99",
+  "PACKAGE_MANIFEST.commit": "bec7076",
+  "PACKAGE_MANIFEST.branch": "HEAD"
+}
+[02/10/26, 15:04:59:364] info: persistUuid:: Generated uuid 
+{
+  "uuid": "7a429674-93f8-455c-891c-7b3477c7620b"
+}
+[02/10/26, 15:04:59:364] info: persistUuid:: Uuid persisted successfully 
+[02/10/26, 15:04:59:365] info: getSentryDSN: Setting sentry URL to slack.com 
+[02/10/26, 15:04:59:379] info: Could not load previous electron version 
+[02/10/26, 15:04:59:752] info: Breadcrumb: electron: app.will-finish-launching 
+[02/10/26, 15:04:59:755] info: Breadcrumb: electron: app.ready 
+[02/10/26, 15:04:59:767] info: Breadcrumb: electron: app.session-created 
+[02/10/26, 15:04:59:768] info: Breadcrumb: electron: app.session-created 
+[02/10/26, 15:04:59:771] info: Store: persist/PERSIST 
+[02/10/26, 15:04:59:782] info: Store: persist/REHYDRATE No persisted state
+[02/10/26, 15:04:59:782] warn: Telemetry queued before configured 
+{
+  "event": 1001000
+}
+[02/10/26, 15:04:59:782] warn: Telemetry trace before configured 
+{
+  "eventName": "desktop_performance_record"
+}
+[02/10/26, 15:04:59:782] info: Initial Boot Timestamp: 1770703499135
+        Boot Phase: REHYDRATE
+        Duration: 3ms
+        From Boot to REHYDRATE: 647ms
+        Invoked on Startup: false
+        CPU Speed: 100 
+[02/10/26, 15:04:59:782] info: Store: RECORD_PERFORMANCE_TIMING 
+{
+  "phase": 0,
+  "interval": 3
+}
+[02/10/26, 15:04:59:783] info: Store: UPDATE_SETTINGS 
+{
+  "locale": "en-US"
+}
+[02/10/26, 15:04:59:784] info: Store: INITIALIZE 
+{
+  "0": {
+    "tokens": [
+      "z-app-T078XLTM9FG-10506028865984-1f09dfd7a9b7994feb8cf3a04aab62fe224b0f5dd9e905fc277fe46a1302883c"
+    ]
+  },
+  "resourcePath": "/snap/slack/216/usr/lib/slack/resources/app.asar",
+  "tsaToken": "[REDACTED]",
+  "bootFragments": [],
+  "protoUrl": "[REDACTED]"
+}
+[02/10/26, 15:04:59:785] info: Store: SET_SESSION_MODE 
+[02/10/26, 15:04:59:814] info: getLinuxDistro: osInfo 
+{
+  "os": "Ubuntu Core",
+  "name": "Ubuntu Core 20",
+  "release": "20",
+  "codename": null
+}
+[02/10/26, 15:04:59:814] info: initializeEnvironmentEpic: set user agent fallback 
+{
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64; Ubuntu Core 20) AppleWebKit/537.36 (KHTML, like Gecko) Slack/4.46.99 Chrome/140.0.7339.133 Electron/38.1.2 Safari/537.36 Snap Sonic Slack_SSB/4.46.99"
+}
+[02/10/26, 15:04:59:814] info: Store: READY 
+{
+  "0": {
+    "tokens": [
+      "z-app-T078XLTM9FG-10506028865984-1f09dfd7a9b7994feb8cf3a04aab62fe224b0f5dd9e905fc277fe46a1302883c"
+    ]
+  },
+  "resourcePath": "/snap/slack/216/usr/lib/slack/resources/app.asar",
+  "tsaToken": "[REDACTED]",
+  "bootFragments": [],
+  "protoUrl": "[REDACTED]",
+  "appVersion": "4.46.99",
+  "arch": "x64",
+  "isGpuCompositionAvailable": true,
+  "platform": "linux",
+  "platformVersion": {
+    "major": 6,
+    "minor": 8,
+    "build": 0
+  },
+  "developerMenuOverride": false,
+  "uuid": "7a429674-93f8-455c-891c-7b3477c7620b",
+  "applicationProcessSessionId": "N2E0Mjk2NzQtOTNmOC00NTVjLTg5MWMtN2IzNDc3Yzc2MjBiXzE3NzA3MDM0OTkzNjQ=",
+  "distribution": "Snap",
+  "clientEnvironment": 1000,
+  "invokedOnStartup": false,
+  "linux": {
+    "os": "Ubuntu Core",
+    "name": "Ubuntu Core 20",
+    "release": "20",
+    "codename": ""
+  }
+}
+[02/10/26, 15:04:59:815] info: Store: SET_ACCESSIBILITY_SUPPORT_ENABLED 
+[02/10/26, 15:04:59:815] info: initializeApplicationEpic: trying to set ntlm credential domain for session 
+{
+  "sessionId": "PROD_DEFAULT_SESSION"
+}
+[02/10/26, 15:04:59:815] info: initializeApplicationEpic: Setting spellcheck dictionary URL 
+{
+  "dictionaryUrl": "https://spellcheck.slack-edge.com/dictionaries_v2/"
+}
+[02/10/26, 15:04:59:815] info: initializeApplicationEpic: Welcome to Slack 4.46.99 x64 
+[02/10/26, 15:04:59:815] info: Store: CREATE_WINDOW 
+{
+  "type": "main"
+}
+[02/10/26, 15:04:59:815] info: Store: HANDLE_DEEP_LINK 
+{
+  "url": "[REDACTED]"
+}
+[02/10/26, 15:04:59:832] info: Breadcrumb: electron: app.web-contents-created 
+[02/10/26, 15:04:59:838] info: Breadcrumb: electron: app.browser-window-created 
+[02/10/26, 15:04:59:844] info: MagicLogin: Making magic login API request to https://app.slack.com/api/ 
+[02/10/26, 15:04:59:847] info: Store: MAGIC_LOGIN_IN_PROGRESS true
+[02/10/26, 15:04:59:848] info: logExternalConfigEpic: initial external config 
+{
+  "defaults": {}
+}
+[02/10/26, 15:04:59:848] info: getIsUpdateSupported: Updates are not supported 
+{
+  "version": "4.46.99",
+  "reasons": [
+    "using Linux"
+  ],
+  "distribution": "Snap",
+  "executable": "/snap/slack/216/usr/lib/slack"
+}
+[02/10/26, 15:04:59:849] info: persistUuid:: Generated uuid 
+{
+  "uuid": "e78a792d-6458-420b-9cae-4713c1c0da79"
+}
+[02/10/26, 15:04:59:849] info: persistUuid:: Uuid persisted successfully 
+[02/10/26, 15:04:59:855] info: Store: SET_UPDATE_SUPPORTED 
+[02/10/26, 15:04:59:856] info: Breadcrumb: electron: powerMonitor.newListener 
+[02/10/26, 15:04:59:856] info: Breadcrumb: electron: powerMonitor.newListener 
+[02/10/26, 15:04:59:857] info: Breadcrumb: electron: powerMonitor.newListener 
+[02/10/26, 15:04:59:872] info: Breadcrumb: electron: app.web-contents-created 
+[02/10/26, 15:04:59:872] info: Breadcrumb: electron: app.browser-window-created 
+[02/10/26, 15:04:59:874] info: Store: WINDOW_CREATED 
+{
+  "type": "main",
+  "webappType": "app",
+  "id": 2,
+  "frame": {
+    "isHtmlFullScreen": false,
+    "isCurrentlyAudible": false,
+    "isFullScreen": false,
+    "isMinimized": false,
+    "isMaximized": false,
+    "isVisible": false,
+    "isFocused": false,
+    "bounds": {
+      "x": 915,
+      "y": 513,
+      "width": 800,
+      "height": 600
+    },
+    "hasVibrancy": false,
+    "isAlwaysOnTop": false
+  }
+}
+[02/10/26, 15:04:59:876] info: Initial Boot Timestamp: 1770703499135
+        Boot Phase: MAIN_WINDOW_CREATED
+        Duration: 94ms
+        From Boot to MAIN_WINDOW_CREATED: 741ms
+        Invoked on Startup: false
+        CPU Speed: 100 
+[02/10/26, 15:04:59:876] info: Store: RECORD_PERFORMANCE_TIMING 
+{
+  "phase": 1,
+  "interval": 94
+}
+[02/10/26, 15:04:59:877] info: Watching for keyboard layout changes 
+[02/10/26, 15:04:59:887] info: Store: UPDATE_SETTINGS 
+{
+  "keyboardLayout": "kr,us"
+}
+[02/10/26, 15:04:59:889] info: validateBoundsForDisplay: Bounds {"width":1200,"height":944,"x":715,"y":342} not contained in Display with workArea {"x":2560,"y":0,"width":1920,"height":1080} 
+[02/10/26, 15:04:59:890] info: Breadcrumb: electron: powerMonitor.newListener 
+[02/10/26, 15:04:59:890] info: Breadcrumb: electron: powerMonitor.newListener 
+[02/10/26, 15:04:59:891] info: initialSettingsPayload: trying to invalidate settings 
+{
+  "payload": {
+    "launchOnStartup": false,
+    "PrefSSBFileDownloadPath": "/home/[REDACTED]/Downloads",
+    "PrefSSBFileDownloadPathDisplayName": "Downloads",
+    "hasRunApp": true
+  }
+}
+[02/10/26, 15:04:59:891] info: Store: UPDATE_SETTINGS 
+{
+  "launchOnStartup": false,
+  "PrefSSBFileDownloadPath": "/home/[REDACTED]/Downloads",
+  "PrefSSBFileDownloadPathDisplayName": "Downloads",
+  "hasRunApp": true
+}
+[02/10/26, 15:04:59:894] info: Feature Check: requesting features from https://app.slack.com/api/ 
+[02/10/26, 15:04:59:895] info: Breadcrumb: electron: powerMonitor.newListener 
+[02/10/26, 15:04:59:895] info: Breadcrumb: electron: powerMonitor.newListener 
+[02/10/26, 15:04:59:895] info: Breadcrumb: electron: powerMonitor.newListener 
+[02/10/26, 15:04:59:932] warn: Failed to install protocol handler for slack:// links 
+[02/10/26, 15:04:59:933] info: Startup Display id=0 at (2560, 0) [1920 x 1080] 
+[02/10/26, 15:04:59:933] info: Startup Display id=6 at (0, 0) [2560 x 1600] 
+[02/10/26, 15:04:59:934] info: registerLifeCycleEvents: Registering webContents:2 
+[02/10/26, 15:04:59:934] info: registerLifeCycleEvents: webContents:2 is type 'app' 
+[02/10/26, 15:04:59:934] info: Store: UPSERT_WEB_CONTENTS 
+{
+  "id": 2,
+  "state": "unloaded",
+  "type": "app"
+}
+[02/10/26, 15:04:59:937] info: getSonicBaseURL: 
+{
+  "url": "https://app.slack.com"
+}
+[02/10/26, 15:04:59:938] info: Permission check denied: 
+{
+  "isMainFrame": true,
+  "permission": "media",
+  "requestingOrigin": null,
+  "requestingUrl": null,
+  "securityOrigin": null,
+  "mediaType": "video",
+  "slackChildWindowRequest": {
+    "result": false,
+    "reason": "Not child window URL"
+  }
+}
+[02/10/26, 15:04:59:938] info: Permission check denied: 
+{
+  "isMainFrame": true,
+  "permission": "media",
+  "requestingOrigin": null,
+  "requestingUrl": null,
+  "securityOrigin": null,
+  "mediaType": "audio",
+  "slackChildWindowRequest": {
+    "result": false,
+    "reason": "Not child window URL"
+  }
+}
+[02/10/26, 15:04:59:938] info: Permission check denied: 
+{
+  "isMainFrame": true,
+  "permission": "geolocation",
+  "requestingOrigin": null,
+  "requestingUrl": null,
+  "securityOrigin": null,
+  "slackChildWindowRequest": {
+    "result": false,
+    "reason": "Not child window URL"
+  }
+}
+[02/10/26, 15:05:00:051] info: Breadcrumb: electron: app.gpu-info-update 
+[02/10/26, 15:05:00:051] info: collectSystemInfo: Received app.gpu-info-update event 
+[02/10/26, 15:05:00:060] info: System configuration information 
+{
+  "info": {
+    "total_memory_in_gb": 62,
+    "gpuFeatures": {
+      "2d_canvas": "enabled",
+      "direct_rendering_display_compositor": "disabled_off_ok",
+      "gpu_compositing": "enabled",
+      "multiple_raster_threads": "enabled_on",
+      "opengl": "enabled_on",
+      "rasterization": "enabled",
+      "raw_draw": "disabled_off_ok",
+      "skia_graphite": "disabled_off",
+      "trees_in_viz": "disabled_off",
+      "video_decode": "enabled",
+      "video_encode": "disabled_software",
+      "vulkan": "disabled_off",
+      "webgl": "enabled",
+      "webgl2": "enabled",
+      "webgpu": "disabled_off",
+      "webnn": "disabled_off"
+    },
+    "cpu_model": "Intel(R) Core(TM) Ultra 9 275HX",
+    "cpu_logical_core": 24,
+    "cpu_clock_speed": 5066,
+    "gpuDevice": [
+      {
+        "active": false,
+        "deviceId": 0,
+        "gpuPreference": 0,
+        "vendorId": 0
+      }
+    ],
+    "machine_model_name": "unknown",
+    "machine_model_version": "unknown",
+    "crash_db_size_kb": 1
+  }
+}
+[02/10/26, 15:05:00:060] info: Store: SET_HW_ACCEL_AVAILABILITY enabled
+[02/10/26, 15:05:00:292] info: Breadcrumb: electron.net: undefined 
+{
+  "url": "[REDACTED]",
+  "method": "GET",
+  "status_code": 200
+}
+[02/10/26, 15:05:00:294] info: Feature Check: received experiments 
+{
+  "ok": true,
+  "experiments": [
+    {
+      "experiment": "",
+      "disable_chrome_features": [
+        "PostQuantumKyber"
+      ],
+      "type": "normal"
+    },
+    {
+      "experiment": "",
+      "enable_slack_features": [
+        "desktop_loading_screen"
+      ],
+      "type": "normal"
+    }
+  ]
+}
+[02/10/26, 15:05:00:299] info: Store: UPDATE_DESKTOP_FEATURES 
+[
+  "desktop_loading_screen"
+]
+[02/10/26, 15:05:00:300] info: Store: UPDATE_SETTINGS 
+{
+  "signInMethod": "browser"
+}
+[02/10/26, 15:05:00:301] info: Store: UPDATE_SETTINGS 
+{
+  "devToolsEnabled": false
+}
+[02/10/26, 15:05:00:302] info: applyDesktopFeaturesAppEpic: enabled following features 
+[
+  "desktop_loading_screen"
+]
+[02/10/26, 15:05:00:577] info: Breadcrumb: electron: renderer.dom-ready 
+{
+  "id": 1,
+  "url": "[REDACTED]"
+}
+[02/10/26, 15:05:00:581] info: Breadcrumb: electron: window.ready-to-show 
+{
+  "id": 1,
+  "url": "[REDACTED]"
+}
+[02/10/26, 15:05:00:582] info: Breadcrumb: electron: window.close 
+{
+  "id": 1,
+  "url": "[REDACTED]"
+}
+[02/10/26, 15:05:00:582] info: Store: MAGIC_LOGIN_IN_PROGRESS 
+[02/10/26, 15:05:00:583] info: Breadcrumb: electron: renderer.destroyed 
+{
+  "id": 1,
+  "url": "[REDACTED]"
+}
+[02/10/26, 15:05:00:637] info: Breadcrumb: electron: window.closed 
+{
+  "id": 1,
+  "url": "[REDACTED]"
+}
+[02/10/26, 15:05:00:640] info: Breadcrumb: electron.net: undefined 
+{
+  "url": "[REDACTED]",
+  "method": "POST",
+  "status_code": 200
+}
+[02/10/26, 15:05:00:640] info: Breadcrumb: electron.net: undefined 
+{
+  "url": "[REDACTED]",
+  "method": "POST",
+  "status_code": 200
+}
+[02/10/26, 15:05:00:890] info: Store: SET_WINDOW_FRAME 
+{
+  "id": 2,
+  "frame": {
+    "bounds": {
+      "x": 715,
+      "y": 342,
+      "width": 1200,
+      "height": 944
+    }
+  },
+  "fromEvent": true
+}
+[02/10/26, 15:05:00:953] info: Store: SET_WINDOW_FRAME 
+{
+  "id": 2,
+  "frame": {
+    "bounds": {
+      "x": 715,
+      "y": 342,
+      "width": 1200,
+      "height": 944
+    }
+  },
+  "fromEvent": true
+}
+[02/10/26, 15:05:01:834] info: Store: UPDATE_SETTINGS 
+{
+  "userTheme": "light"
+}
+[02/10/26, 15:05:01:838] info: Store: UPDATE_SETTINGS 
+{
+  "systemThemeSyncEnabled": false
+}
+[02/10/26, 15:05:01:851] info: Permission check granted: 
+{
+  "isMainFrame": true,
+  "permission": "media",
+  "requestingOrigin": "https://app.slack.com/",
+  "requestingUrl": "https://app.slack.com/ssb/first?redir=%2Fssb%2Fclient",
+  "securityOrigin": null,
+  "mediaType": "video",
+  "slackChildWindowRequest": {
+    "result": false,
+    "reason": "Not child window URL"
+  }
+}
+[02/10/26, 15:05:01:851] info: Permission check granted: 
+{
+  "isMainFrame": true,
+  "permission": "media",
+  "requestingOrigin": "https://app.slack.com/",
+  "requestingUrl": "https://app.slack.com/ssb/first?redir=%2Fssb%2Fclient",
+  "securityOrigin": null,
+  "mediaType": "audio",
+  "slackChildWindowRequest": {
+    "result": false,
+    "reason": "Not child window URL"
+  }
+}
+[02/10/26, 15:05:01:851] info: Permission check granted: 
+{
+  "isMainFrame": true,
+  "permission": "geolocation",
+  "requestingOrigin": "https://app.slack.com/",
+  "requestingUrl": "https://app.slack.com/ssb/first?redir=%2Fssb%2Fclient",
+  "securityOrigin": null,
+  "slackChildWindowRequest": {
+    "result": false,
+    "reason": "Not child window URL"
+  }
+}
+[02/10/26, 15:05:01:888] info: Breadcrumb: electron: renderer.dom-ready 
+{
+  "id": 2,
+  "url": "[REDACTED]"
+}
+[02/10/26, 15:05:01:888] info: registerLifeCycleEvents: webContents:2 from 'unloaded' to 'loaded' took 1954 ms 
+[02/10/26, 15:05:01:888] info: Store: UPSERT_WEB_CONTENTS 
+{
+  "id": 2,
+  "state": "loaded"
+}
+[02/10/26, 15:05:01:889] info: Initial Boot Timestamp: 1770703499135
+        Boot Phase: WEB_CONTENTS_DOM_READY
+        Duration: 2013ms
+        From Boot to WEB_CONTENTS_DOM_READY: 2754ms
+        Invoked on Startup: false
+        CPU Speed: 100 
+[02/10/26, 15:05:01:889] info: Store: RECORD_PERFORMANCE_TIMING 
+{
+  "phase": 2,
+  "interval": 2013
+}
+[02/10/26, 15:05:01:890] info: initializeMainWindowEpic: Showing main window 
+{
+  "maximized": false,
+  "shouldHide": false,
+  "fullScreen": false
+}
+[02/10/26, 15:05:01:890] info: Breadcrumb: electron: window.show 
+{
+  "id": 2,
+  "url": "[REDACTED]"
+}
+[02/10/26, 15:05:01:891] info: Store: SET_WINDOW_FRAME 
+{
+  "id": 2,
+  "frame": {
+    "isVisible": true
+  },
+  "fromEvent": true
+}
+[02/10/26, 15:05:01:891] info: Store: MAIN_WINDOW_SHOWN 
+[02/10/26, 15:05:01:891] info: Store: CLEAR_NOTIFICATIONS 
+[02/10/26, 15:05:01:894] info: waitAuthCookieChange: waiting for auth change for session 
+{
+  "sessionId": "PROD_DEFAULT_SESSION"
+}
+[02/10/26, 15:05:01:896] info: Permission check granted: 
+{
+  "isMainFrame": true,
+  "permission": "background-sync",
+  "requestingOrigin": "https://app.slack.com/",
+  "requestingUrl": "https://app.slack.com/ssb/first?redir=%2Fssb%2Fclient",
+  "securityOrigin": null,
+  "slackChildWindowRequest": {
+    "result": false,
+    "reason": "Not child window URL"
+  }
+}
+[02/10/26, 15:05:01:898] info: Breadcrumb: electron: window.ready-to-show 
+{
+  "id": 2,
+  "url": "[REDACTED]"
+}
+[02/10/26, 15:05:01:928] info: Breadcrumb: electron: window.focus 
+{
+  "id": 2,
+  "url": "[REDACTED]"
+}
+[02/10/26, 15:05:01:928] info: Breadcrumb: electron: app.browser-window-focus 
+[02/10/26, 15:05:01:928] info: Store: SET_WINDOW_FRAME 
+{
+  "id": 2,
+  "frame": {
+    "isFocused": true
+  },
+  "fromEvent": true
+}
+[02/10/26, 15:05:02:163] info: Breadcrumb: electron.net: undefined 
+{
+  "url": "[REDACTED]",
+  "method": "POST",
+  "status_code": 200
+}
+[02/10/26, 15:05:02:164] info: Breadcrumb: electron.net: undefined 
+{
+  "url": "[REDACTED]",
+  "method": "POST",
+  "status_code": 200
+}
+[02/10/26, 15:05:02:164] info: Breadcrumb: electron.net: undefined 
+{
+  "url": "[REDACTED]",
+  "method": "POST",
+  "status_code": 200
+}
+[02/10/26, 15:05:02:165] info: Breadcrumb: electron.net: undefined 
+{
+  "url": "[REDACTED]",
+  "method": "POST",
+  "status_code": 200
+}
+[02/10/26, 15:05:02:204] info: Finished download of spellcheck dictionary 
+{
+  "code": "ko"
+}
+[02/10/26, 15:05:02:223] info: Spellcheck dictionary initialized 
+{
+  "code": "ko"
+}
+[02/10/26, 15:05:02:340] info: Store: SET_NETWORK_STATUS online
+[02/10/26, 15:05:02:521] info: registerLifeCycleEvents: webContents:2 is type 'app' 
+[02/10/26, 15:05:02:521] info: Store: UPSERT_WEB_CONTENTS 
+{
+  "id": 2,
+  "type": "app",
+  "history": "[REDACTED]"
+}
+[02/10/26, 15:05:02:926] info: Store: SET_WINDOW_FRAME 
+{
+  "id": 2,
+  "frame": {
+    "bounds": {
+      "x": 715,
+      "y": 342,
+      "width": 1200,
+      "height": 944
+    }
+  },
+  "fromEvent": true
+}
+[02/10/26, 15:05:02:927] info: Store: UPDATE_SETTINGS 
+{
+  "mainWindowSettings": {
+    "fullScreen": false,
+    "maximized": false,
+    "bounds": {
+      "x": 715,
+      "y": 342,
+      "width": 1200,
+      "height": 944
+    }
+  }
+}
+[02/10/26, 15:05:04:781] info: Store: persist/FLUSH 
+[02/10/26, 15:05:06:789] info: Breadcrumb: electron: window.blur 
+{
+  "id": 2,
+  "url": "[REDACTED]"
+}
+[02/10/26, 15:05:06:789] info: Breadcrumb: electron: app.browser-window-blur 
+[02/10/26, 15:05:06:789] info: Store: SET_WINDOW_FRAME 
+{
+  "id": 2,
+  "frame": {
+    "isFocused": false
+  },
+  "fromEvent": true
+}
+[02/10/26, 15:05:07:070] info: Store: SET_WINDOW_FRAME 
+{
+  "id": 2,
+  "frame": {
+    "bounds": {
+      "x": 231,
+      "y": 700,
+      "width": 1200,
+      "height": 944
+    }
+  },
+  "fromEvent": true
+}
+[02/10/26, 15:05:07:071] info: Store: UPDATE_SETTINGS 
+{
+  "mainWindowSettings": {
+    "fullScreen": false,
+    "maximized": false,
+    "bounds": {
+      "x": 231,
+      "y": 700,
+      "width": 1200,
+      "height": 944
+    }
+  }
+}
+[02/10/26, 15:05:09:802] info: Breadcrumb: electron: window.focus 
+{
+  "id": 2,
+  "url": "[REDACTED]"
+}
+[02/10/26, 15:05:09:802] info: Breadcrumb: electron: app.browser-window-focus 
+[02/10/26, 15:05:09:802] info: Store: SET_WINDOW_FRAME 
+{
+  "id": 2,
+  "frame": {
+    "isFocused": true
+  },
+  "fromEvent": true
+}
+[02/10/26, 15:05:10:802] info: Breadcrumb: electron: window.close 
+{
+  "id": 2,
+  "url": "[REDACTED]"
+}
+[02/10/26, 15:05:10:802] info: Main window closed, consider it a quit action 
+{
+  "runFromTray": true,
+  "keepAppInTaskbar": false
+}
+[02/10/26, 15:05:10:803] info: Store: QUIT_APP 
+[02/10/26, 15:05:10:803] info: Store: DOWNLOADS_CLEANED_UP 
+[02/10/26, 15:05:10:804] info: Breadcrumb: electron: window.hide 
+{
+  "id": 2,
+  "url": "[REDACTED]"
+}
+[02/10/26, 15:05:10:804] info: Store: SET_WINDOW_FRAME 
+{
+  "id": 2,
+  "frame": {
+    "isVisible": false
+  },
+  "fromEvent": true
+}
+[02/10/26, 15:05:10:805] info: EpicHelpers: Flushing cookie store for session 
+{
+  "sessionId": "PROD_DEFAULT_SESSION"
+}
+[02/10/26, 15:05:10:805] info: Disposing dD… 
+[02/10/26, 15:05:10:805] info: Disposing AD… 
+[02/10/26, 15:05:10:805] info: Disposing $E… 
+[02/10/26, 15:05:10:807] info: Breadcrumb: electron: window.blur 
+{
+  "id": 2,
+  "url": "[REDACTED]"
+}
+[02/10/26, 15:05:10:807] info: Breadcrumb: electron: app.browser-window-blur 
+[02/10/26, 15:05:10:807] info: Store: SET_WINDOW_FRAME 
+{
+  "id": 2,
+  "frame": {
+    "isFocused": false
+  },
+  "fromEvent": true
+}
+[02/10/26, 15:05:10:810] info: registerLifeCycleEvents: webContents:2 from 'loaded' to 'page-closed' took 8289 ms 
+[02/10/26, 15:05:10:810] info: Store: UPSERT_WEB_CONTENTS 
+{
+  "id": 2,
+  "state": "page-closed"
+}
+[02/10/26, 15:05:10:811] info: flushLocalSettings: Flushing local-settings.json 
+{
+  "keys": [
+    "useHwAcceleration",
+    "rxLogging"
+  ]
+}
+[02/10/26, 15:05:10:811] info: LocalSettings: updating values 
+{
+  "key": "useHwAcceleration",
+  "value": true
+}
+[02/10/26, 15:05:10:813] info: Store: persist/FLUSH 
+[02/10/26, 15:05:10:814] info: Breadcrumb: electron: renderer.destroyed 
+{
+  "id": 2,
+  "url": "[REDACTED]"
+}
+[02/10/26, 15:05:10:815] info: Store: REMOVE_WEB_CONTENTS 
+{
+  "id": 2
+}
+[02/10/26, 15:05:10:841] info: Breadcrumb: electron: window.closed 
+{
+  "id": 2,
+  "url": "[REDACTED]"
+}
+[02/10/26, 15:05:10:841] info: Store: REMOVE_WINDOW 2
+[02/10/26, 15:05:10:842] info: Breadcrumb: electron: app.window-all-closed 
+[02/10/26, 15:05:10:842] info: Breadcrumb: electron: app.before-quit 
+[02/10/26, 15:05:10:842] info: Breadcrumb: electron: app.will-quit 
+[02/10/26, 15:05:10:842] info: Telling native-keymap to ignore all future events as we are quitting 
+[02/10/26, 15:05:11:114] info: Breadcrumb: electron: app.quit 

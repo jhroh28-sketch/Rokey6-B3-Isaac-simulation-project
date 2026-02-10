@@ -1,0 +1,5 @@
+{"timestamp":3388337,"category":"browser.usage","name":"interaction","extra":{"widget_id":"urlbar-input","flow_id":"{8c765893-daf6-4303-904f-b5a0f6f42e4a}","glean_timestamp":"1770690393392","source":"nav-bar"}}
+{"timestamp":3471113,"category":"browser.usage","name":"interaction","extra":{"source":"nav-bar","widget_id":"urlbar-input","flow_id":"{8c765893-daf6-4303-904f-b5a0f6f42e4a}","glean_timestamp":"1770690476168"}}
+{"timestamp":3504772,"category":"browser.usage","name":"interaction","extra":{"flow_id":"{8c765893-daf6-4303-904f-b5a0f6f42e4a}","source":"tabs-bar","glean_timestamp":"1770690509827","widget_id":"tabs-newtab-button"}}
+{"timestamp":3653907,"category":"browser.usage","name":"interaction","extra":{"flow_id":"{8c765893-daf6-4303-904f-b5a0f6f42e4a}","glean_timestamp":"1770690658962","source":"keyboard","widget_id":"key-newNavigator"}}
+{"timestamp":3656741,"category":"browser.usage","name":"interaction","extra":{"source":"tabs-bar","flow_id":"{8c765893-daf6-4303-904f-b5a0f6f42e4a}","widget_id":"cmd-closeWindow","glean_timestamp":"1770690661796"}}
